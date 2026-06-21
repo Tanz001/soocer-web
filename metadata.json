@@ -1,0 +1,6 @@
+{
+  "name": "3D Football Website",
+  "description": "An award-winning, scroll-driven cinematic 3D football showcase with interactive 3D elements, stats HUD, and live match parallax reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

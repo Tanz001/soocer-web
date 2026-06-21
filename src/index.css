@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Grotesk:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", "Archivo Black", sans-serif;
+  --font-sub: "Bebas Neue", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+  
+  --color-base: #0B0D0C;
+  --color-alt: #0E1F16;
+  --color-gold: #D8B25C;
+  --color-pitch: #3FA34D;
+  --color-blue: #3E7CFF;
+  --color-offwhite: #F4F1EA;
+  --color-warmgrey: #8A8B85;
+  --color-leather: #5C3A21;
+}
+
+/* CSS Resets & Styles */
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #0B0D0C;
+  color: #F4F1EA;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide cursor only for desktop with pointing devices */
+@media (pointer: fine) {
+  .custom-cursor-enabled {
+    cursor: none !important;
+  }
+  .custom-cursor-enabled * {
+    cursor: none !important;
+  }
+}
+
+/* Cinematic effects */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.022;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.glow-spot {
+  background: radial-gradient(circle 500px at 50% 50%, rgba(216, 178, 92, 0.08), transparent 70%);
+}
+
+.glow-green {
+  background: radial-gradient(circle 600px at 50% 50%, rgba(63, 163, 77, 0.06), transparent 80%);
+}
+
+.grid-bg {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(216, 178, 92, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 178, 92, 0.03) 1px, transparent 1px);
+}
+
+/* Custom scroll bar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8B25C33;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D8B25C66;
+}
+
+/* Clip Path Wipes */
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+}
